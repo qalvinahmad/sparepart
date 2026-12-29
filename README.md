@@ -1,0 +1,20 @@
+<h1 align="center">Sparepart</h1>
+<p align="center">5-axis CNC milling: an order page, an admin panel and a machine operator panel.</p>
+
+> Simulator only. The machine panel is not connected to any machine and never sends motion commands. A physical emergency stop is still required.
+
+## Features
+
+- Order request form with a model upload, and order tracking by code
+- Orders with model details read from STL, price, payment and shipping
+- G-code check with a 3D toolpath and material removal
+- Work offsets G54 to G59, tool table, five-axis jog and overrides
+- Hero that runs the real simulator on a 5-axis sample
+
+## Stack
+
+TypeScript.
+
+## Source
+
+The code is in a private repository.
