@@ -1,3 +1,4 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="Sparepart icon"></p>
 <h1 align="center">Sparepart</h1>
 <p align="center">5-axis CNC milling: an order page, an admin panel and a machine operator panel.</p>
 
