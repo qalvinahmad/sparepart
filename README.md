@@ -4,6 +4,18 @@
 
 > Simulator only. The machine panel is not connected to any machine and never sends motion commands. A physical emergency stop is still required.
 
+## Preview
+
+![sparepart cover](assets/cover.png)
+
+| | |
+|---|---|
+| ![Order page](assets/previews/preview-1.png) | ![Services and steps](assets/previews/preview-2.png) |
+| ![Order request and tracking](assets/previews/preview-3.png) | ![G-code running in the simulator](assets/previews/preview-4.png) |
+| ![Finished program](assets/previews/preview-5.png) | ![Orders in the admin panel](assets/previews/preview-6.png) |
+
+Sample orders, and a simulated machine.
+
 ## Features
 
 - Order request form with a model upload, and order tracking by code
