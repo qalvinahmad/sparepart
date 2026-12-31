@@ -14,12 +14,12 @@
 | ![Order request and tracking](assets/previews/preview-3.png) | ![G-code running in the simulator](assets/previews/preview-4.png) |
 | ![Finished program](assets/previews/preview-5.png) | ![Orders in the admin panel](assets/previews/preview-6.png) |
 
-Sample orders, and a simulated machine. The iron tiger in the logo was generated with Z-Image Turbo, then traced; illustrations use [Hairline](https://github.com/lucasmarkes/hairline).
+Sample orders, and a simulated machine. The iron tiger in the logo was generated with Z-Image Turbo, then traced; the illustrations are drawn from solid models of the parts, in the style of [Hairline](https://github.com/lucasmarkes/hairline).
 
 ## Features
 
 - Order request form with a model upload, and order tracking by code
-- Orders with model details read from STL, price, payment and shipping
+- Orders with a 360 degree 3D model, its size and volume, price, payment and shipping
 - G-code check with a 3D toolpath and material removal
 - Work offsets G54 to G59, tool table, five-axis jog and overrides
 - Hero that runs the real simulator on a 5-axis sample
