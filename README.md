@@ -14,7 +14,7 @@
 | ![Order request and tracking](assets/previews/preview-3.png) | ![G-code running in the simulator](assets/previews/preview-4.png) |
 | ![Finished program](assets/previews/preview-5.png) | ![Orders in the admin panel](assets/previews/preview-6.png) |
 
-Sample orders, and a simulated machine.
+Sample orders, and a simulated machine. The iron tiger in the logo was generated with Z-Image Turbo, then traced; illustrations use [Hairline](https://github.com/lucasmarkes/hairline).
 
 ## Features
 
@@ -26,7 +26,7 @@ Sample orders, and a simulated machine.
 
 ## Stack
 
-TypeScript.
+TypeScript, React, Three.js. Ready for Supabase (database, edge function, private storage).
 
 ## Source
 
